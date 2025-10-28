@@ -1,6 +1,7 @@
 import pandas as pd
 import chardet
 
+
 def detectar_encoding(arquivo):
     """Detecta o encoding do arquivo"""
     with open(arquivo, 'rb') as f:
